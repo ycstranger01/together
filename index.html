@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#78D8FF">
+  <meta name="description" content="A little space for the moments, rituals, and memories you share together.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>Together — Our Little Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="features.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="starfield" id="starfield" aria-hidden="true"></div>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Together home">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27s-11-6.8-11-14a6.2 6.2 0 0 1 11-3.9A6.2 6.2 0 0 1 27 13c0 7.2-11 14-11 14Z"/><path d="M8 14h5l2-4 3 8 2-4h4"/></svg></span>
+        <span class="brand-copy"><strong>together</strong><small>OUR LITTLE UNIVERSE</small></span>
+      </a>
+      <div class="sidebar-label">YOUR SPACE</div>
+      <nav class="nav-list">
+        <a class="nav-item active" href="#home" aria-current="page"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z"/></svg></span>Home</a>
+        <a class="nav-item" href="#love-counter"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M20.8 8.6c0 5.4-8.8 11-8.8 11s-8.8-5.6-8.8-11A4.5 4.5 0 0 1 12 6.1a4.5 4.5 0 0 1 8.8 2.5Z"/></svg></span>Our story</a>
+        <a class="nav-item" href="#daily-question"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-8.8 8.4 9.2 9.2 0 0 1-4.1-1L3 20l1.3-4.3a8 8 0 0 1-1.4-4.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/><path d="M9.5 9a2.5 2.5 0 1 1 4.7 1.2c-.7 1-2.2 1.3-2.2 2.8m0 3h.01"/></svg></span>Daily question</a>
+        <a class="nav-item" href="#mood-checkin"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 2 3.5 2 3.5-2 3.5-2M9 9h.01M15 9h.01"/></svg></span>Mood check-in</a>
+        <a class="nav-item" href="#memories-gallery"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span>Memories</a>
+        <a class="nav-item" href="#truth-dare"><span class="nav-icon">✧</span>Truth or Dare</a>
+        <a class="nav-item" href="#love-letters"><span class="nav-icon">♡</span>Love letters</a>
+        <a class="nav-item" href="#surprise-box"><span class="nav-icon">✦</span>Surprise box</a>
+        <a class="nav-item" href="#spin-wheel"><span class="nav-icon">◉</span>Spin the wheel</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tiny-note"><span class="tiny-sparkle">✦</span><p>A little reminder:<br><strong>you’re on the same team.</strong></p></div>
+        <button class="profile-button" type="button" aria-label="Your shared space"><span class="avatar-stack"><i>A</i><i>J</i></span><span><strong>Alex & Jamie</strong><small>Your shared space</small></span><span class="more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M16 27s-11-6.8-11-14a6.2 6.2 0 0 1 11-3.9A6.2 6.2 0 0 1 27 13c0 7.2-11 14-11 14Z"/></svg></span><strong>together</strong></div><div class="date-label"><span class="date-dot"></span><span id="today-label">YOUR SPACE, JUST FOR TWO</span></div><button class="install-button hidden" id="install-app" type="button">Install app <span>↓</span></button><button class="icon-button notification-button" type="button" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Zm-8 12h4"/></svg><i></i></button></header>
+      <div class="page-wrap">
+        <section class="hero reveal" aria-labelledby="hero-title">
+          <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+          <div class="hero-content">
+            <div class="eyebrow"><span class="eyebrow-line"></span> A SOFTER PLACE TO LAND <span class="eyebrow-line"></span></div>
+            <h1 id="hero-title">Together, in our<br><span>little universe</span> <b class="hero-heart" aria-hidden="true">♥</b></h1>
+            <p class="hero-copy">A little corner of the cosmos that belongs to just the two of you.<br class="desktop-break"> Make yourself at home, Alex & Jamie.</p>
+            <div class="hero-actions"><a class="primary-button" href="#love-counter">Wander around <span>↗</span></a><span class="hero-caption"><span class="caption-heart">♡</span> made for your kind of magic</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <span class="spark spark-1">✦</span><span class="spark spark-2">✧</span><span class="spark spark-3">·</span><span class="spark spark-4">✦</span>
+            <div class="moon-glow"></div><div class="moon"><span></span></div>
+            <div class="planet-ring ring-one"></div><div class="planet-ring ring-two"></div>
+            <div class="orbit-dot dot-one"></div><div class="orbit-dot dot-two"></div>
+            <div class="love-orbit"><span class="orbit-heart">♥</span></div>
+            <span class="planet-label">somewhere<br>in our orbit</span>
+          </div>
+          <div class="hero-foot"><span>✧</span> TWO HEARTS, ONE LITTLE UNIVERSE <span class="hero-foot-right">SCROLL TO EXPLORE <b>↓</b></span></div>
+        </section>
+
+        <section class="section-heading reveal"><div><div class="section-kicker">A LITTLE CHECK-IN</div><h2>Your universe, <em>today.</em></h2></div><span class="today-pill"><span>✦</span> JUST THE TWO OF YOU</span></section>
+
+        <section class="dashboard-grid" aria-label="Your relationship dashboard">
+          <article class="glass-card counter-card reveal" id="love-counter">
+            <div class="card-topline"><span class="card-icon heart-icon"><svg viewBox="0 0 24 24"><path d="M20.8 8.6c0 5.4-8.8 11-8.8 11s-8.8-5.6-8.8-11A4.5 4.5 0 0 1 12 6.1a4.5 4.5 0 0 1 8.8 2.5Z"/></svg></span><span class="card-label">OUR LITTLE TIMELINE</span><button class="card-menu" aria-label="Love counter options">···</button></div>
+            <div class="counter-decoration" aria-hidden="true"><span>♡</span></div><h3>All this time,<br>all this <em>love.</em></h3><div class="counter-number"><strong id="days-count">428</strong><span>days<br>together</span></div><div class="card-footer"><span><i class="live-dot"></i> since September 14, 2025</span><span class="footer-spark">✧</span></div>
+          </article>
+
+          <article class="glass-card question-card reveal" id="daily-question">
+            <div class="card-topline"><span class="card-icon question-icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-8.8 8.4 9.2 9.2 0 0 1-4.1-1L3 20l1.3-4.3a8 8 0 0 1-1.4-4.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/><path d="M9.5 9a2.5 2.5 0 1 1 4.7 1.2c-.7 1-2.2 1.3-2.2 2.8m0 3h.01"/></svg></span><span class="card-label">TODAY’S LITTLE QUESTION</span><span class="question-number">01 <span>/ 30</span></span></div>
+            <div class="question-content"><span class="question-spark">✧ A MOMENT TO GET CLOSER</span><h3>What’s one small thing I do that always makes your day a little better?</h3><p>No perfect answer needed. Just a little moment to see each other.</p></div>
+            <a class="text-button" href="#question-heading">Share your answer <span>↗</span></a>
+            <div class="question-decoration" aria-hidden="true">“</div>
+          </article>
+
+          <article class="glass-card mood-card reveal" id="mood-checkin">
+            <div class="card-topline"><span class="card-icon mood-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 2 3.5 2 3.5-2 3.5-2M9 9h.01M15 9h.01"/></svg></span><span class="card-label">HOW’S YOUR HEART?</span><span class="mood-status">YOUR TURN</span></div>
+            <h3>A little check-in<br>with <em>yourself.</em></h3><p class="mood-sub">Pick the feeling that found you today.</p><label class="mood-partner-label">For <input id="mood-partner" maxlength="30" value="You" aria-label="Name for this mood check-in"></label>
+            <div class="mood-options" role="group" aria-label="Choose your mood"><button type="button" class="mood-choice" data-mood="glowing" aria-label="Glowing">☀️<span>glowing</span></button><button type="button" class="mood-choice" data-mood="soft" aria-label="Soft">🌷<span>soft</span></button><button type="button" class="mood-choice" data-mood="thoughtful" aria-label="Thoughtful">☁️<span>thoughtful</span></button><button type="button" class="mood-choice" data-mood="low" aria-label="A little low">🌙<span>a little low</span></button></div>
+            <div class="mood-foot"><span id="mood-feedback">Just for you, no wrong answers.</span><span>♡</span></div>
+          </article>
+
+          <article class="glass-card memories-card reveal" id="memories">
+            <div class="memory-image" aria-hidden="true"><div class="memory-sun"></div><div class="memory-horizon"></div><div class="memory-hill hill-back"></div><div class="memory-hill hill-front"></div><span class="memory-star star-a">✦</span><span class="memory-star star-b">✧</span><span class="memory-stamp">A GOOD<br>DAY, KEPT</span></div>
+            <div class="memory-details"><div class="card-topline"><span class="card-icon memory-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span><span class="card-label">LITTLE TIME CAPSULES</span><button class="card-menu" aria-label="Memories options">···</button></div><h3>Keep the moments<br>that <em>feel like you.</em></h3><div class="memory-bottom"><span><span class="memory-count">✦</span> Your memories live here</span><a class="round-arrow" href="#memories-gallery" aria-label="Open memories">↗</a></div></div>
+          </article>
+        </section>
+        <section class="feature-intro reveal" aria-label="Explore together"><div><div class="section-kicker">MORE LITTLE RITUALS</div><h2>Make a little room for <em>magic.</em></h2></div><p>Small ways to feel closer, right here in your little universe.</p></section>
+        <section class="feature-grid" aria-label="Interactive features">
+          <article class="glass-card feature-panel counter-settings" aria-labelledby="counter-heading"><div class="card-topline"><span class="card-icon heart-icon">♡</span><span class="card-label">YOUR TIMELINE</span></div><h3 id="counter-heading">Every day, a little more <em>us.</em></h3><p class="feature-description">Choose your date and celebrate every day, month, and year together.</p><form id="relationship-form" class="inline-form"><label for="relationship-date">Your start date</label><div class="form-row"><input id="relationship-date" name="date" type="date" required><button class="small-button" type="submit">Save date</button></div><p class="inline-feedback" id="relationship-feedback" aria-live="polite"></p></form><div class="duration-display" id="duration-display" aria-live="polite"></div></article>
+          <article class="glass-card feature-panel question-panel" aria-labelledby="question-heading"><div class="card-topline"><span class="card-icon question-icon">✧</span><span class="card-label">TODAY, BETWEEN US</span><span class="question-number" id="daily-question-date"></span></div><h3 id="question-heading" class="daily-question-text"></h3><p class="feature-description">Two answers, kept together in this browser.</p><form id="answers-form" class="stack-form"><div class="answer-fields"></div><button class="small-button" type="submit">Save our answers <span>♡</span></button><p class="inline-feedback" id="answers-feedback" aria-live="polite"></p></form></article>
+          <article class="glass-card feature-panel mood-history-panel" aria-labelledby="mood-history-heading"><div class="card-topline"><span class="card-icon mood-icon">☼</span><span class="card-label">YOUR HEART, LATELY</span></div><h3 id="mood-history-heading">A little <em>mood journal.</em></h3><p class="feature-description">Choose a mood on the check-in above. Your history stays on this device.</p><div class="mood-history" id="mood-history"></div><div class="empty-state mood-empty">Your mood journal is waiting for its first little note.</div></article>
+          <article class="glass-card feature-panel game-panel" id="truth-dare" aria-labelledby="game-heading"><div class="card-topline"><span class="card-icon question-icon">✦</span><span class="card-label">A GAME FOR TWO</span></div><h3 id="game-heading">Truth <em>or</em> Dare?</h3><p class="feature-description">Pick a side, then let the universe choose.</p><div class="segmented-control" role="group" aria-label="Choose Truth or Dare"><button type="button" class="segment-button active" data-game-mode="truth" aria-pressed="true">Truth</button><button type="button" class="segment-button" data-game-mode="dare" aria-pressed="false">Dare</button></div><div class="prompt-card" id="game-prompt" aria-live="polite"><span>✧ YOUR NEXT LITTLE ADVENTURE</span><p>Choose a mode and draw a card when you’re ready.</p></div><button class="small-button" id="draw-prompt" type="button">Draw a card <span>↗</span></button><p class="inline-feedback" id="game-feedback" aria-live="polite"></p></article>
+          <article class="glass-card feature-panel letters-panel" id="love-letters" aria-labelledby="letters-heading"><div class="card-topline"><span class="card-icon memory-icon">♡</span><span class="card-label">WORDS TO KEEP</span></div><h3 id="letters-heading">A little letter, <em>from you.</em></h3><p class="feature-description">Write something they can come back to.</p><form id="letter-form" class="stack-form"><input type="hidden" name="id"><label>From<input name="sender" maxlength="40" placeholder="Your name" required></label><label>Letter title<input name="title" maxlength="80" placeholder="A little note for you" required></label><label>Your message<textarea name="message" maxlength="3000" rows="4" placeholder="Write from the heart…" required></textarea></label><div class="form-row"><button class="small-button" type="submit" id="letter-submit">Save letter <span>♡</span></button><button class="quiet-button hidden" type="button" id="letter-cancel">Cancel edit</button></div><p class="inline-feedback" id="letter-feedback" aria-live="polite"></p></form><div class="letter-list" id="letter-list"></div><div class="empty-state" id="letters-empty">No letters yet. Start with one kind sentence.</div></article>
+          <article class="glass-card feature-panel surprise-panel" id="surprise-box" aria-labelledby="surprise-heading"><div class="card-topline"><span class="card-icon heart-icon">✧</span><span class="card-label">A TINY, TINY SURPRISE</span></div><h3 id="surprise-heading">For no reason at <em>all.</em></h3><p class="feature-description">A little reminder can turn an ordinary day golden.</p><button class="gift-button" id="open-surprise" type="button" aria-label="Open your surprise"><span class="gift-bow">✧</span><span class="gift-lid"></span><span class="gift-box"><i></i></span><span class="gift-sparkles">✦　✧　·</span></button><div class="surprise-message" id="surprise-message" aria-live="polite">There’s a little something in here for you.</div><button class="small-button" id="surprise-button" type="button">Open your little gift <span>↗</span></button></article>
+          <article class="glass-card feature-panel memories-manager" id="memories-gallery" aria-labelledby="memories-manager-heading"><div class="card-topline"><span class="card-icon memory-icon">✦</span><span class="card-label">LITTLE TIME CAPSULES</span></div><h3 id="memories-manager-heading">Keep a moment <em>close.</em></h3><p class="feature-description">Add a date, a few words, and a photo if you like. Photos are compressed and saved in this browser.</p><form id="memory-form" class="stack-form"><label>Memory title<input name="title" maxlength="80" placeholder="The day we found that little café" required></label><div class="form-row"><label class="date-field">When<input name="date" type="date" required></label><label class="file-field">Photo (optional)<input name="photo" type="file" accept="image/*"><small>Images only, up to 8 MB</small></label></div><label>A few details<textarea name="description" maxlength="1200" rows="3" placeholder="What do you want to remember?" required></textarea></label><button class="small-button" type="submit">Save memory <span>♡</span></button><p class="inline-feedback" id="memory-feedback" aria-live="polite"></p></form><div class="memory-gallery" id="memory-gallery"></div><div class="empty-state" id="memories-empty">The gallery is yours to fill with little things worth keeping.</div></article>
+          <article class="glass-card feature-panel wheel-panel" id="spin-wheel" aria-labelledby="wheel-heading"><div class="card-topline"><span class="card-icon mood-icon">◉</span><span class="card-label">LET LUCK PICK TONIGHT</span></div><h3 id="wheel-heading">What shall we <em>do?</em></h3><p class="feature-description">A little date idea, a silly challenge, or a cute shared moment.</p><div class="wheel-stage"><span class="wheel-pointer" aria-hidden="true">▾</span><div class="wheel" id="wheel" role="img" aria-label="Eight possible date ideas and playful activities"><span>DATE</span><span>PLAY</span><span>COZY</span><span>MAKE</span><span>WANDER</span><span>LAUGH</span><span>SHARE</span><span>HUG</span></div></div><div class="wheel-result" id="wheel-result" aria-live="polite">Give it a spin and see what finds you.</div><button class="small-button" id="spin-button" type="button">Spin our little wheel <span>↻</span></button></article>
+        </section>
+        <footer class="feature-note">Your letters, moods, answers, and memories are saved only in this browser on this device. They do not automatically sync between partners’ devices.</footer>
+        <footer class="page-footer"><span>Made of little moments <b>♥</b></span><span>YOUR SPACE IS SAVED ON THIS DEVICE <span class="device-dot"></span></span></footer>
+      </div>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><a class="mobile-nav-item active" href="#home" aria-current="page"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z"/></svg><span>Home</span></a><a class="mobile-nav-item" href="#love-counter"><svg viewBox="0 0 24 24"><path d="M20.8 8.6c0 5.4-8.8 11-8.8 11s-8.8-5.6-8.8-11A4.5 4.5 0 0 1 12 6.1a4.5 4.5 0 0 1 8.8 2.5Z"/></svg><span>Our story</span></a><a class="mobile-nav-item" href="#daily-question"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-8.8 8.4 9.2 9.2 0 0 1-4.1-1L3 20l1.3-4.3a8 8 0 0 1-1.4-4.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg><span>Question</span></a><a class="mobile-nav-item" href="#mood-checkin"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 2 3.5 2 3.5-2 3.5-2M9 9h.01M15 9h.01"/></svg><span>Check-in</span></a><a class="mobile-nav-item" href="#memories-gallery"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>Memories</span></a></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
